@@ -18,7 +18,7 @@ Here is the bigger picture of the toolkit
 
 
 
-We are aiming to work on the following projects and complete by the end of the program.
+We are aiming to work on the following projects and complete by the end of the program. Please check our [proposal template](https://github.com/womensp2p/GSoC-Projects/wiki/Proposal-Template-for-GSoC-2018) for the Google Summer of Code 2018
 
 1. [Women's P2P toolkit web client](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-web-client)
 2. [Women's P2P toolkit server](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-server)
