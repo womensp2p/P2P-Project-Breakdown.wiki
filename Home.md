@@ -24,4 +24,5 @@ We are committed to:
 Our goal is to collaborate with contributors who are excited to join the mission and achieve it the open source way! Together we will build some impactful tools, learn and improve skills. 
 
 * Please do join our [Giiter Chanel](https://gitter.im/womensp2p/Lobby) to engage with the Women's P2P community.
+* Please go to our [youtube page](https://www.youtube.com/channel/UCR7LOqpnmlTG19g8kHu1WMw) to understand the problem which we are trying to solve. 
 * Please check out our [development workflow](https://github.com/womensp2p/GSoC-Projects/wiki/Development-workflow) to get started. 
