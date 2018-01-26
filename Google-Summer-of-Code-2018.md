@@ -4,3 +4,12 @@ There is a growing global movement to dramatically increase the number of women 
 * Isolation (lack of immediate family or community support, or: “Why aren’t you home with your children?”)
 * Greater challenges raising money
 * Challenges reaching out to constituents (illiteracy, privacy, lack of computers)
+
+# Women's P2P toolkit
+
+Women’s P2P Network is partnering with women’s organizations, women candidates, and technologists to build The Electing Women Platform and Toolkit that will
+
+- Build a global community of women candidates and supporters, where women can tell their stories from the campaign trail and offer each other support
+- Enable women candidates to report violence, threats, and corruption
+- Enable women candidates to reach out to constituents who may be connected by “alternate means” such as SMS and community/ham radio.
+- Over time, we will add localized tools such as support for training women candidates and raising money.
