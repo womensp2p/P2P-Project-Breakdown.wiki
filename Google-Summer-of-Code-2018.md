@@ -20,10 +20,10 @@ Here is the bigger picture of the toolkit
 
 We are aiming to work on the following projects and complete by the end of the program.
 
-1. Women's P2P toolkit web client
-2. Women's P2P toolkit server
-3. Women's P2P toolkit account system
-4. Opportunity toolkit
-5. Election Toolkit App
-6. Testimony and Message Web Portal
+1. [Women's P2P toolkit web client](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-web-client)
+2. [Women's P2P toolkit server](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-server)
+3. [Women's P2P toolkit account system](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-account-system)
+4. [Opportunity toolkit](https://github.com/womensp2p/GSoC-Projects/wiki/Opportunity-toolkit)
+5. [Election Toolkit App](https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App)
+6. [Testimony and Message Web Portal](https://github.com/womensp2p/GSoC-Projects/wiki/Testimony-and-Message-Web-Portal)
 
