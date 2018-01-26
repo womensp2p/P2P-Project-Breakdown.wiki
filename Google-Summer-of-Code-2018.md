@@ -13,3 +13,17 @@ Women’s P2P Network is partnering with women’s organizations, women candidat
 - Enable women candidates to report violence, threats, and corruption
 - Enable women candidates to reach out to constituents who may be connected by “alternate means” such as SMS and community/ham radio.
 - Over time, we will add localized tools such as support for training women candidates and raising money.
+
+Here is the bigger picture of the toolkit 
+
+
+
+We are aiming to work on the following projects and complete by the end of the program.
+
+1. Women's P2P toolkit web client
+2. Women's P2P toolkit server
+3. Women's P2P toolkit account system
+4. Opportunity toolkit
+5. Election Toolkit App
+6. Testimony and Message Web Portal
+
