@@ -26,3 +26,4 @@ Our goal is to collaborate with contributors who are excited to join the mission
 * Please do join our [Gitter Channel](https://gitter.im/womensp2p/Lobby) to engage with the Women's P2P community.
 * Please go to our [youtube page](https://www.youtube.com/channel/UCR7LOqpnmlTG19g8kHu1WMw) to understand the problem which we are trying to solve. 
 * Please check out our [development workflow](https://github.com/womensp2p/GSoC-Projects/wiki/Development-workflow) to get started. 
+* Visit the ideas page for [GSoC 2018](https://github.com/womensp2p/GSoC-Projects/wiki/Google-Summer-of-Code-2018)
