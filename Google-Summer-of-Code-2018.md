@@ -1,0 +1,6 @@
+There is a growing global movement to dramatically increase the number of women elected to political office. Yet, no matter where they live, women globally face similar challenges which create an uneven playing field with their male opponents.  These challenges can also lead to a feeling of isolation, making it difficult for women to remain in their races.  Among these challenges are:
+						
+* Harassment, threats, violence, and corruption
+* Isolation (lack of immediate family or community support, or: “Why aren’t you home with your children?”)
+* Greater challenges raising money
+* Challenges reaching out to constituents (illiteracy, privacy, lack of computers)
