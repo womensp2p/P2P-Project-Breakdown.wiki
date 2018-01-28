@@ -6,4 +6,3 @@ This is a simple React Native application to handle the following functionalitie
 - Ability to send and receive messages
 - Build a network that helps women candidates feel “less alone", Community like tab to help receive support messages from other women across the world
 
-![](https://drive.google.com/file/d/1buSsfDY63oQFN09PJyENpT_TT8euOrj4/view?usp=sharing)
