@@ -11,6 +11,9 @@ Lightweight server logic built-in Django/Flask to design APIs to
 ## Repository 
 [P2P-toolkit-server](https://github.com/womensp2p/P2P-toolkit-server)
 
+## Difficulty
+Intermediate
+
 ## Skills Required
 
 * Python
