@@ -9,6 +9,9 @@ file somewhere else.
 *In the future, this "Testimony" portal will be adapted for other projects, including ending violence against
 women, ending girl trafficking, and other violence-related issues.
 
+## Difficulty
+Intermediate
+
 ## Skills required
 
 * React Native
