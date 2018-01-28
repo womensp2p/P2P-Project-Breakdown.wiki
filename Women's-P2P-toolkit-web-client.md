@@ -24,3 +24,10 @@ The women's P2P toolkit web client aims at providing the
 
 TBD
 
+## Useful resources
+
+* [React Native](https://facebook.github.io/react-native/)
+* [Twilio APIs](https://www.twilio.com/docs/api)
+* [Deploy to Android](https://stackoverflow.com/questions/32783344/deploy-publish-android-app-made-with-react-native)
+* [Deploy to IOS](https://medium.com/react-native-development/deploying-a-react-native-app-for-ios-pt-1-a79dfd15acb8)
+
