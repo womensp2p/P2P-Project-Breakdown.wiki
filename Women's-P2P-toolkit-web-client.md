@@ -1,9 +1,25 @@
-This is a simple React Native application to handle the following functionalities
+The women's P2P toolkit web client aims at providing the
 
-- Ability to upload any media file (be it audio recording, text or video) or record from the application to send an alert post to all possible social media (Facebook, twitter, etc)
-- Offline queueing system to publish the messages when the internet bandwidth is available
-- Support to deploy the application to devices like IVR, Radios, brick phones which are being used frequently by the women from Kenya
-- Ability to send and receive messages
-- Build a network that helps women candidates feel “less alone", Community like tab to help receive support messages from other women across the world
+- Ability to upload any media file(video, image), record from the application.
+- Based on the network connectivity, either the application uses the offline communication services like Twilio or Bandwidth to pass the user input to the toolkit server. 
+- Provide support for devices like brick mobile phones.
+- Ability to send and receive messages(in any media form)
+- Enable location tracking to provide immediate help if required. 
+- Use of certain keywords from the user to grade the severity of the issue. 
+- Should be able to deploy the React Native application to IOS, Web, and Android.
 
 ![](https://github.com/womensp2p/GSoC-Projects/blob/master/webclient%20-%20Page%201.png)
+
+## Repository 
+
+## Skills Required
+
+* JavaScript
+* React Native
+* Good understanding of REST protocols
+* Ability to do a feasibility study on Twilio, Bandwidth, and other services for offline communication like SMS, phone calls.
+* Ability to deploy the React Native application to IOS and Android.
+
+## Mentors 
+
+
