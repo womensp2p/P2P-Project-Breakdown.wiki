@@ -2,7 +2,7 @@ The women's P2P toolkit web client aims at providing the
 
 - Ability to upload any media file(video, image), record from the application.
 - Based on the network connectivity, either the application uses the offline communication services like Twilio or Bandwidth to pass the user input to the toolkit server. 
-- Provide support for devices like brick mobile phones.
+- Provide support for devices like brick mobile phones and **radio**.
 - Ability to send and receive messages(in any media form)
 - Enable location tracking to provide immediate help if required. 
 - Use of certain keywords from the user to grade the severity of the issue. 
