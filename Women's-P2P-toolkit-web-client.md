@@ -19,6 +19,7 @@ The women's P2P toolkit web client aims at providing the
 * Good understanding of REST protocols
 * Ability to do a feasibility study on Twilio, Bandwidth, and other services for offline communication like SMS, phone calls.
 * Ability to deploy the React Native application to IOS and Android.
+* Feasibility study around adding support for Radio and other devices used by the local women in Kenya for communication. 
 
 ## Mentors 
 
