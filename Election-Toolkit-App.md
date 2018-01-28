@@ -1,9 +1,19 @@
-The Women's Election Toolkit will be an Android app (with a future internet portal) that enables women
-candidates to connect with their (frequently illiterate) constituents (through bulk messaging in variety of
-media, for both brick and smart phones).
+The Women's Election Toolkit will be React Native app (which is a plugin which sits within the toolkit web client) that enables women candidates to connect with their (frequently illiterate) constituents (through bulk messaging in a variety of media, for both brick and smartphones).
 The app will:
-* Enable bulk messaging to constituents, using both brick and smart phones (using above database)
+* Enable bulk messaging to constituents, using both brick and smartphones (using above database)
 * Facilitate recording of testimony (as in the Web portal described above),
-* Enable the reporting of threats, corruption and violence (using same testimony feature)
+* Enable the reporting of threats, corruption, and violence (using same testimony feature)
 * Allow for sending and receiving messages of support, and
 * Enable fundraising from global sources.
+
+## Skills required
+
+* React Native
+* Python
+* Django/Flask
+* MySQL
+* Feasibility study on designing the flow of the application. 
+
+## Mentors
+
+TBD
