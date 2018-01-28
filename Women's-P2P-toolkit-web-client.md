@@ -8,7 +8,7 @@ The women's P2P toolkit web client aims at providing the
 - Use of certain keywords from the user to grade the severity of the issue. 
 - Should be able to deploy the React Native application to IOS, Web, and Android.
 
-![](https://github.com/womensp2p/GSoC-Projects/blob/master/webclient%20-%20Page%201.png)
+![](https://github.com/womensp2p/GSoC-Projects/blob/master/toolkit-webclient.png)
 ## Repository 
 [P2P-toolkit-webclient](https://github.com/womensp2p/P2P-toolkit-webclient)
 
