@@ -6,6 +6,9 @@ The app will:
 * Allow for sending and receiving messages of support, and
 * Enable fundraising from global sources.
 
+## Difficulty
+Intermediate
+
 ## Skills required
 
 * React Native
