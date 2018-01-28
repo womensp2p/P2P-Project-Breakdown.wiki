@@ -7,6 +7,9 @@
 ## Repository 
 [P2P-toolkit-account-system](https://github.com/womensp2p/P2P-toolkit-account-system)
 
+## Difficulty
+Intermediate
+
 ## Skills Required
 
 * MySQL
