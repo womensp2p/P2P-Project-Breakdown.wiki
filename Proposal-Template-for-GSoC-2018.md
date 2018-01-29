@@ -24,7 +24,7 @@ All project proposals need to be mindful of key issues affecting women and inclu
 * * * Radio (both FM and ham radio networks)
 * * * In person /  word of mouth (in markets, refugee camps, seed coops and other microfinance groups)  Despite being non-digital networks, these in-person women's networks have stopped wars, elected leaders, and should be included.
 
-Include with your proposals:
+Be sure to include with your proposals:
 * Wireframes and other visual schemas
 * Similar examples from your research, if applicable
 * Links to any existing tools (such as existing ictd applications) you may integrate with your project
