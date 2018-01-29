@@ -1,4 +1,4 @@
-For GSoC 2018, Women's P2P Network is providing both globally-focused and organizational projects.  All projects share a common goal of connecting and including communities of women using different onramps (such as sms, radio, brick phones, in addition to smartphones and computers).  Student applicants should be mindful of this goal in your proposals. (During the application period, we are planning to hold an online session that goes over the project and possibilities for and challenges related to addressing these issues.)
+For GSoC 2018, Women's P2P Network is providing both globally-focused and organizational projects.  All projects share a common goal of connecting and including communities of women using different onramps (such as sms, radio, brick phones, in addition to smartphones and computers).  Student applicants should be mindful of this goal in your proposals. (During the application period, we are planning to hold an online session that goes over the project including possibilities for and challenges related to addressing these issues.)
 
 ***
 
