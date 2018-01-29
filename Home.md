@@ -1,6 +1,17 @@
-# Mission 
+# Our Mission 
 
-The Women’s P2P Network is igniting a movement to connect every woman on earth, including the nearly 700 million of the world’s women who are being left behind because of barriers that overwhelmingly affect women – such as literacy, access, and privacy concerns. We are building a collaborative, global community of technical and professional women, grassroots women, philanthropists, and organizations who are leveraging local technology (such as community radio, gatherings in markets, and voice interfaces for mobile phone messaging) to develop the tools needed to ensure that we all have a seat at the table, and that every woman is counted.
+Women's P2P Network is a growing, global community of girl-geeks, grassroots women, and organizations, developing tools that better connect women within and across borders. Our focus is strengthening global women’s communities around key issues, such as ending violence, electing women to political office, and supporting micro-entrepreneurs. Our priority is to create platforms with “onramps” to connect and include the 700 million women normally left behind, due to barriers such as literacy, computer access, and privacy concerns, by incorporating such “old school” technologies such as voice applications, sms, and community radio, still the world’s most-used media platform.
+
+The long-term vision is to create a network that enables every woman on earth to connect, organize, and collaborate,   - both locally and across borders - irrespective of computer access, language differences, and other traditional barriers. Each woman a seat at the table with an equal voice. Through local and global women's virtual “meetups” women will be able to offer support and assistance with collective goals.
+
+# Our History
+
+The Women’s P2P Network was founded by Rachel Leventhal, a documentary journalist, whose 20 years of empowering women and girls to tell their stories was crystallized in a single moment: “I was in Monrovia in 2005 covering the Liberian election. I witnessed women – some were professionals, some were activists, may others were illiterate and poor – perform a historic feat: In a grassroots effort, they mobilized using basic, local technology such as radio and the human networks they had formed in refugee camps during the war and working in the markets, to elect Ellen Johnson Sirleaf as Africa’s first woman president. They accomplished this, what years of outside peacekeepers and NGOs could not, by building on the simple tools they already use, and connecting to each other.” Rachel envisioned building a network that could similarly connect similarly diverse women on a global scale
+
+# Our Activities
+
+Our first projects took place in Haiti, where we collaborated with local women technologists to support Haitian microentrepreneurs by building basic cell phone and SMS. We have also hosted several cross-border “hackathons,” delivered a TED Talk, organized a Python training via Skype for Haitian women university students, and have participated for several years in the Grace Hopper Conference Open Source Day Codeathon for Humanity.
+We are currently focusing on building an Electing Women Toolkit and platform that will bring much-needed support to global women candidates and support a growing global movement to elect a greater number of women to political office.
 
 # Our Values and Vision
 
