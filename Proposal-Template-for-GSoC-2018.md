@@ -14,6 +14,8 @@ All project proposals need to be mindful of key issues affecting women and inclu
 * Privacy and Safety Concerns:
 * * Options for anonymity, optional location tagging, etc.
 
+* Language differences
+
 * "Onramps" to overcome barriers to connectivity:
 * * Illiteracy (consider voice)
 * * Computer access (In many countries, women will be get information and send messages using "alternative" means such as:
