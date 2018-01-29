@@ -21,3 +21,9 @@ All project proposals need to be mindful of key issues affecting women and inclu
 * * * Basic android phones (a group of women may share a single phone)
 * * * Radio (both FM and ham radio networks)
 * * * In person /  word of mouth (in markets, refugee camps, seed coops and other microfinance groups)  Despite being non-digital networks, these in-person women's networks have stopped wars, elected leaders, and should be included.
+
+Include with your proposals:
+* Wireframes and other visual schemas
+* Similar examples from your research, if applicable
+* Links to any existing tools you may include
+
