@@ -7,7 +7,7 @@
 * Describe any plans you have over the time period of GSOC (including the community bonding period) in addition to GSoC, such as classes, a summer job, vacation plans, master's thesis, etc.
 * Please provide a description of your expertise for the given skill set for the project you have chosen. 
 
-# Proposal Conent Guidelines
+# Proposal Content Guidelines
 
 All project proposals need to be mindful of key issues affecting women and include specific remedies for:
 
@@ -27,5 +27,5 @@ All project proposals need to be mindful of key issues affecting women and inclu
 Include with your proposals:
 * Wireframes and other visual schemas
 * Similar examples from your research, if applicable
-* Links to any existing tools you may include
+* Links to any existing tools (such as existing ictd applications) you may integrate with your project
 
