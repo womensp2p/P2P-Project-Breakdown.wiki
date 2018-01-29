@@ -1,4 +1,4 @@
-A separate "service" app/s and/or plugin for existing service app/s that support grassroots women's networks in a way they find most valuable, such as:
+A separate "Service" App/s and/or plugins for existing service apps that support grassroots women's networks in a way they find most valuable, such as:
 * Reporting violence
 * Price of goods at the market
 * Basic accounting tools 
