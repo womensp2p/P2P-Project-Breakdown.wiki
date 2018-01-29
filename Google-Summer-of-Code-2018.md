@@ -19,8 +19,8 @@ Women’s P2P Network is partnering with women’s organizations, women candidat
 
 * Build a global community of women candidates and supporters, where women can tell their stories from the campaign trail (including threats, harassment, and other challenges) and offer each other support
 * Enable women candidates to report violence, threats, and corruption
-* Enable women candidates to reach out to constituents who may be connected by “alternate means” such as SMS and community/ham radio.
-* Over time, we will add localized tools such as support for training women candidates and raising money.
+* Enable women candidates to reach out to constituents who may be connected by “alternate means” such as SMS and community/ham radio
+* Over time, we will add localized tools such as support for training women candidates and raising money
 
 Here is the bigger picture of the toolkit 
 
