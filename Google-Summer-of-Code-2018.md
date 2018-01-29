@@ -22,8 +22,6 @@ Women’s P2P Network is partnering with women’s organizations, women candidat
 * Enable women candidates to reach out to constituents who may be connected by “alternate means” such as SMS and community/ham radio
 * Over time, we will add localized tools such as support for training women candidates and raising money
 
-Here is the bigger picture of the toolkit 
-
 ### Projects
 
 We plan to work on the following projects and complete by the end of the program.  Please check our [proposal template](https://github.com/womensp2p/GSoC-Projects/wiki/Proposal-Template-for-GSoC-2018) for the Google Summer of Code 2018:
