@@ -34,6 +34,8 @@ In addition to creating the backend for our “Electing Women Toolkit,” this w
 
 ### Phone and Web App Projects
 
+These apps will be built as plugins to the above infrastructure. 
+
 4. [Election Toolkit App](https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App)
 5. [Testimony and Message Web Portal](https://github.com/womensp2p/GSoC-Projects/wiki/Testimony-and-Message-Web-Portal)
 6. [Service App](https://github.com/womensp2p/GSoC-Projects/wiki/%22Service-App%22--(for-grassroots-women))
