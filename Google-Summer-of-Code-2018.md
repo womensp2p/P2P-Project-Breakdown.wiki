@@ -28,6 +28,7 @@ We plan to work on the following projects and complete by the end of the program
 
 ### Infrastructure Projects
 In addition to creating the backend for our “Electing Women Toolkit,” this will be the foundation of our network, to be later used for other campaigns such as ending violence, supporting global women entrepreneurs, women’s environmental movements, etc. and will also enable future “Global Women’s Meetups” around key issues:
+![](https://github.com/womensp2p/GSoC-Projects/blob/master/Overview.png)
 1. [Women's P2P toolkit web client](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-web-client)
 2. [Women's P2P toolkit server](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-server)
 3. [Women's P2P toolkit account system](https://github.com/womensp2p/GSoC-Projects/wiki/Women's-P2P-toolkit-account-system)
