@@ -1,4 +1,4 @@
-# Grace Hopper 2018 Open Source Hackathon 
+# Grace Hopper 2018 Open Source Day Hackathon 
 
 ## Problem Statement
 
@@ -9,6 +9,8 @@ There is a growing global movement to increase the number of women elected to pu
 As a way to help overcome these barriers, Women's P2P Network is creating a “toolkit” in the form of a (1) webapp and (2) android app that will connect women candidates to their local constituents as well as to each other in a supportive global community. The toolkit will also ultimately offer support services such as fundraising.
 
 ## GHC Open Source Day Hackathon 2018 Projects
+
+The goal of the GHC projects will be to create a scaled-down demo that will allow for iteration with women's organizations and supporters.  
 
 
 
