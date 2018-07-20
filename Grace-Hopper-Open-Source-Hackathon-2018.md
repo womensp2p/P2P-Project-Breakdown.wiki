@@ -10,10 +10,25 @@ As a way to help overcome these barriers, Women's P2P Network is creating a “t
 
 ## GHC Open Source Day Hackathon 2018 Projects
 
-The goal of the GHC projects will be to create a scaled-down demo that will allow for iteration with women's organizations and supporters:
+The goal of the GHC projects will be to create a scaled-down demo that will allow for iteration with women's organizations and supporters.  
 
-Testimony / "Web Portal"
+The **Android App** will enable women candidates to:
+* Record and schedule posting of candidates stories.
+* Send and receive messages of support
+
+For the scaled-down **web portal** will:
+
+* Stream women candidates' stories
+* Enable sending and receiving, and streaming messages of support
+
+To see how this will fit into the larger project:
+
+**Testimony / "Web Portal"**
 https://github.com/womensp2p/GSoC-Projects/wiki/Testimony-and-Message-Web-Portal
+
+**Android App**
+https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App
+
 
 
 
