@@ -10,7 +10,18 @@ As a way to help overcome these barriers, Women's P2P Network is creating a “t
 
 ## GHC Open Source Day Hackathon 2018 Projects
 
-The goal of the GHC projects will be to create a scaled-down demo that will allow for iteration with women's organizations and supporters.  
+The goal of the GHC projects will be to create a scaled-down demo that will allow for iteration with women's organizations and supporters:
+
+Testimony / "Web Portal"
+https://github.com/womensp2p/GSoC-Projects/wiki/Testimony-and-Message-Web-Portal
+
+
+
+
+
+
+
+
 
 
 
