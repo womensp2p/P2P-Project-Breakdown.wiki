@@ -50,9 +50,4 @@ https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App
 - [Blog post](https://stackabuse.com/accessing-the-twitter-api-with-python/) on using Twitter APIs to post a tweet
 
 **Bonus**
-- If the above deliverable is achieved within 5 hours of time, We would love to have a web client, from which one can send messages to Twitter anonymously. Please have a look at this.
-
-
-
-
-
+- If the above deliverable is achieved within 5 hours of time, We would love to have a web client, from which one can send messages to Twitter anonymously. Please have a look at the [React Native client](https://github.com/womensp2p/P2P-Project-Breakdown/wiki/Women's-P2P-toolkit-web-client).
