@@ -29,10 +29,22 @@ https://github.com/womensp2p/GSoC-Projects/wiki/Testimony-and-Message-Web-Portal
 **Android App**
 https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App
 
+## GHC OSD Hackathon 2018 deliverables
 
+- Messages sent via Twilio must be tweeted onto Women's P2P network.
+- Replies to a tweet must be sent back to the user's mobile as SMS via Twilio.
+- All the rest calls related to Twilio and Twitter must be handled within the flask app.
 
+**Skill set**
+- Idea on using Twilio APIs, Twitter APIs
+- Flask
+- Deploying server code (flask app) to Heroku
 
-
+**Prerequisites**
+- Play around with the [Twilio SMS APIs](https://www.twilio.com/docs/sms/api)
+- Going through [Flask](http://flask.pocoo.org/docs/1.0/quickstart/) documentation will be really helpful 
+- Useful blog for deploying [flask app to Heroku](https://progblog.io/How-to-deploy-a-Flask-App-to-Heroku/)
+- [Blog post](https://stackabuse.com/accessing-the-twitter-api-with-python/) on using Twitter APIs to post a tweet
 
 
 
