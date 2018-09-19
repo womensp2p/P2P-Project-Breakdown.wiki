@@ -38,6 +38,7 @@ https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App
 ![](https://github.com/womensp2p/P2P-Project-Breakdown/blob/master/osd_implementation.png)
 
 **Skillset**
+- Python
 - An idea on using Twilio APIs, Twitter APIs
 - Flask
 - Deploying server code (flask app) to Heroku
@@ -48,7 +49,8 @@ https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App
 - A useful blog for deploying [flask app to Heroku](https://progblog.io/How-to-deploy-a-Flask-App-to-Heroku/)
 - [Blog post](https://stackabuse.com/accessing-the-twitter-api-with-python/) on using Twitter APIs to post a tweet
 
-
+**Bonus**
+- If the above deliverable is achieved within 5 hours of time, We would love to have a web client, from which one can send messages to Twitter anonymously. Please have a look at this.
 
 
 
