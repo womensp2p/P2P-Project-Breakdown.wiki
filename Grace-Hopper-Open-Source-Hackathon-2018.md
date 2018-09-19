@@ -48,6 +48,7 @@ https://github.com/womensp2p/GSoC-Projects/wiki/Election-Toolkit-App
 - Going through [Flask](http://flask.pocoo.org/docs/1.0/quickstart/) documentation will be really helpful 
 - A useful blog for deploying [flask app to Heroku](https://progblog.io/How-to-deploy-a-Flask-App-to-Heroku/)
 - [Blog post](https://stackabuse.com/accessing-the-twitter-api-with-python/) on using Twitter APIs to post a tweet
+- Here's a gold for you all! Having trouble integrating Twilio into Flask app? Have a look at this blog on sending [MMS via Twilio in Python](https://www.twilio.com/blog/2018/05/how-to-receive-and-download-picture-messages-in-python-with-twilio-mms.html)
 
-**Bonus**
+**Bonus Feature**
 - If the above deliverable is achieved within 5 hours of time, We would love to have a web client, from which one can send messages to Twitter anonymously. Please have a look at the [React Native client](https://github.com/womensp2p/P2P-Project-Breakdown/wiki/Women's-P2P-toolkit-web-client).
