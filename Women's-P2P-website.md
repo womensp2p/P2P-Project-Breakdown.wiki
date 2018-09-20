@@ -1,4 +1,4 @@
-The [current website](http://womensp2p.org/) is hosted on PHP / Drupal 7. We would like to rebuild the website giving space for the following entries:
+The [current website](http://www.womensp2p.org/) is hosted on PHP / Drupal 7. We would like to rebuild the website giving space for the following entries:
 
 1. About
 2. Blog 
